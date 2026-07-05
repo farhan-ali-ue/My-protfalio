@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Jordan Reyes</title>
+<meta name="description" content="Get in touch with Jordan Reyes, full-stack developer.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-dot"></span>
+      <span class="brand-name">jordan<span>.</span>reyes</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰ menu</button>
+    <nav class="tabs" aria-label="Primary">
+      <a class="tab" href="index.html"><span class="tab-dot"></span>index.html</a>
+      <a class="tab" href="about.html"><span class="tab-dot"></span>about.html</a>
+      <a class="tab" href="projects.html"><span class="tab-dot"></span>projects.html</a>
+      <a class="tab active" href="contact.html"><span class="tab-dot"></span>contact.html</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap hero" style="padding-bottom:20px;">
+    <div class="eyebrow">contact</div>
+    <h1>Let's talk about your project.</h1>
+    <p class="lede">Fill out the form, or reach out directly through any of the links below.</p>
+  </div>
+
+  <section style="border-top:none;">
+    <div class="wrap">
+      <div class="hero-grid" style="align-items:flex-start;">
+        <div>
+          <div id="success-box" class="success-box">
+            <span class="check">✓</span>
+            <div>
+              <strong>Message received.</strong>
+              <p class="dim" style="margin:4px 0 0;font-size:13.5px;">This is a static demo form, so nothing was actually sent — wire it up to a form service (e.g. Formspree) or your own API to make it live.</p>
+            </div>
+          </div>
+
+          <form id="contact-form" novalidate>
+            <div class="form-field">
+              <label for="name">name</label>
+              <input id="name" name="name" type="text" required placeholder="Your name">
+            </div>
+            <div class="form-field">
+              <label for="email">email</label>
+              <input id="email" name="email" type="email" required placeholder="you@example.com">
+            </div>
+            <div class="form-field">
+              <label for="message">message</label>
+              <textarea id="message" name="message" rows="5" required placeholder="What are you working on?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send message →</button>
+            <p class="form-note">// this demo form does not send email — see the note above once you submit</p>
+          </form>
+        </div>
+
+        <div>
+          <div class="contact-links">
+            <a href="mailto:jordan.reyes@example.com"><span class="k mono">email</span> jordan.reyes@example.com</a>
+            <a href="https://github.com/yourusername"><span class="k mono">github</span> github.com/yourusername</a>
+            <a href="https://linkedin.com/in/yourusername"><span class="k mono">linkedin</span> linkedin.com/in/yourusername</a>
+            <a href="https://twitter.com/yourusername"><span class="k mono">twitter</span> @yourusername</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="statusbar">
+  <div class="statusbar-inner">
+    <div class="statusbar-left">
+      <span class="branch">main</span>
+      <span>UTF-8</span>
+      <span>build passing</span>
+    </div>
+    <div class="statusbar-right">
+      <span>© 2026 Jordan Reyes</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

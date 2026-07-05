@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Jordan Reyes</title>
+<meta name="description" content="Selected projects by Jordan Reyes, full-stack developer.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-dot"></span>
+      <span class="brand-name">jordan<span>.</span>reyes</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰ menu</button>
+    <nav class="tabs" aria-label="Primary">
+      <a class="tab" href="index.html"><span class="tab-dot"></span>index.html</a>
+      <a class="tab" href="about.html"><span class="tab-dot"></span>about.html</a>
+      <a class="tab active" href="projects.html"><span class="tab-dot"></span>projects.html</a>
+      <a class="tab" href="contact.html"><span class="tab-dot"></span>contact.html</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap hero" style="padding-bottom:20px;">
+    <div class="eyebrow">projects</div>
+    <h1>Things I've built.</h1>
+    <p class="lede">A mix of shipped products and side projects. Filter by stack, or open a repo to look at the code directly.</p>
+  </div>
+
+  <section style="border-top:none;">
+    <div class="wrap">
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">all</button>
+        <button class="filter-btn" data-filter="react">react</button>
+        <button class="filter-btn" data-filter="node">node.js</button>
+        <button class="filter-btn" data-filter="python">python</button>
+        <button class="filter-btn" data-filter="typescript">typescript</button>
+      </div>
+
+      <div class="grid-3">
+        <div class="card project-card" data-tags="react,node">
+          <div class="project-status">shipped</div>
+          <h3>Pulse</h3>
+          <p>Real-time analytics dashboard streaming live metrics over WebSockets, with historical rollups in Postgres.</p>
+          <div class="chip-row"><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">PostgreSQL</span></div>
+          <div class="card-links">
+            <a href="https://github.com/yourusername/pulse">↗ GitHub</a>
+            <a href="#">↗ Live demo</a>
+          </div>
+        </div>
+
+        <div class="card project-card" data-tags="typescript,react">
+          <div class="project-status">shipped</div>
+          <h3>Fable CMS</h3>
+          <p>Headless CMS for small teams — type-safe API layer, draft/review workflow, and a plugin system for custom fields.</p>
+          <div class="chip-row"><span class="chip">Next.js</span><span class="chip">Prisma</span><span class="chip">tRPC</span></div>
+          <div class="card-links">
+            <a href="https://github.com/yourusername/fable-cms">↗ GitHub</a>
+            <a href="#">↗ Live demo</a>
+          </div>
+        </div>
+
+        <div class="card project-card" data-tags="python">
+          <div class="project-status">in progress</div>
+          <h3>Routewise</h3>
+          <p>Route optimization API for last-mile delivery, using PostGIS spatial queries and a constraint solver.</p>
+          <div class="chip-row"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">PostGIS</span></div>
+          <div class="card-links">
+            <a href="https://github.com/yourusername/routewise">↗ GitHub</a>
+          </div>
+        </div>
+
+        <div class="card project-card" data-tags="typescript,react">
+          <div class="project-status">shipped</div>
+          <h3>Taskframe</h3>
+          <p>Kanban-style task manager with keyboard-first navigation and offline support via a local-first sync layer.</p>
+          <div class="chip-row"><span class="chip">TypeScript</span><span class="chip">React</span><span class="chip">Redux</span></div>
+          <div class="card-links">
+            <a href="https://github.com/yourusername/taskframe">↗ GitHub</a>
+            <a href="#">↗ Live demo</a>
+          </div>
+        </div>
+
+        <div class="card project-card" data-tags="node">
+          <div class="project-status">shipped</div>
+          <h3>EchoNotes</h3>
+          <p>Voice-to-text note-taking app for mobile, transcribing on-device audio through a queued API pipeline.</p>
+          <div class="chip-row"><span class="chip">React Native</span><span class="chip">Node.js</span></div>
+          <div class="card-links">
+            <a href="https://github.com/yourusername/echonotes">↗ GitHub</a>
+          </div>
+        </div>
+
+        <div class="card project-card" data-tags="python">
+          <div class="project-status">archived</div>
+          <h3>Shoreline</h3>
+          <p>A minimal static site generator, written to learn Rust — compiles Markdown to HTML with a WASM preview build.</p>
+          <div class="chip-row"><span class="chip">Rust</span><span class="chip">WASM</span></div>
+          <div class="card-links">
+            <a href="https://github.com/yourusername/shoreline">↗ GitHub</a>
+          </div>
+        </div>
+      </div>
+      <p class="section-note">Repo links are placeholders — swap in your real GitHub URLs and live demo links.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="statusbar">
+  <div class="statusbar-inner">
+    <div class="statusbar-left">
+      <span class="branch">main</span>
+      <span>UTF-8</span>
+      <span>build passing</span>
+    </div>
+    <div class="statusbar-right">
+      <span>© 2026 Jordan Reyes</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
